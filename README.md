@@ -1,10 +1,13 @@
 # 💫 About Me:
 
 > [!WARNING]
-> **OPERATIVE: `IGOR-D-Z (Ig0r_OxoTnik` // STATUS: IN THE ZONE**
-> I am one of the few survivors. I am a steel hunter.
+> **OPERATIVE: `IGOR-D-Z (Ig0r_OxoTnik)` // STATUS: IN THE ZONE**
+> 
+> I'm one of the few survivors. I'm like a cold‑alloy... I'm a ***steel hunter***.
+> 
 > And I continue to survive in **Zone 404**, **Arzagar 4.04**, and **Fyrnulfir**.
-> Let the **steel hunt** begin!
+> 
+> Let the **steel hunt** begin! Only one must remain—that’s me!
 
 ---
 
@@ -12,10 +15,10 @@
 
 | Module | Arsenal |
 | :--- | :--- |
-| **🛡️ Core & Engine** | **`C++`** • **`C#`** • **`Python`** • **`Unreal Engine`** |
-| **🎯 UI & Desktop** | **`Qt`** • **`QML`** • **`Markdown`** |
-| **📡 Web Systems** | **`HTML5`** • **`CSS3`** • **`JavaScript`** |
-| **🔧 Hangar & Design** | **`Visual Studio`** • **`Figma`** • **`Blender`** • **`Git`** • **`nVIDIA`** |
+| **🛡️ Core & Engine** | <img src="./cplusplus-original.svg" alt="C++" width="40" height="40" /> <img src="./csharp-original.svg" alt="C#" width="40" height="40" /> <img src="./python-original.svg" alt="Python" width="40" height="40" /> <img src="./unrealengine-original.svg" alt="Unreal Engine" width="40" height="40" />|
+| **🎯 UI & Desktop** | <img src="./qt-original.svg" alt="Qt" width="40" height="40" /> <img src="./markdown-original.svg" alt="Markdown" width="40" height="40" /> 🎨`QML` |
+| **📡 Web Systems** | <img src="./html5-original.svg" alt="HTML5" width="40" height="40" /> <img src="./css-original.svg" alt="CSS" width="40" height="40" /> <img src="./javascript-original.svg" alt="JS" width="40" height="40" />|
+| **🔧 Hangar & Design** | <img src="./visualstudio-original.svg" alt="VS" width="40" height="40" /> <img src="./figma-original.svg" alt="Figma" width="40" height="40" /> <img src="./blender-original.svg" alt="Blender" width="40" height="40" /> <img src="./git-original.svg" alt="Git" width="40" height="40" /> 🟩`nVIDIA` |
 
 ---
 
