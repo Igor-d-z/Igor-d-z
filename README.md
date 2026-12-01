@@ -1,68 +1,46 @@
-<div align="center">
+# 💫 About Me:
 
-<!-- Анимированный заголовок в стиле радара / терминала Стального охотника -->
-<img src="https://demolab.com" alt="Typing SVG" />
-
-<p align="center">
-  <img src="https://shields.io" alt="Status" />
-  <img src="https://shields.io" alt="Mode" />
-  <img src="https://shields.io" alt="Unit" />
-</p>
-
-</div>
+> [!WARNING]
+> **OPERATIVE: `IGOR-D-Z (Ig0r_OxoTnik` // STATUS: IN THE ZONE**
+> I am one of the few survivors. I am a steel hunter.
+> And I continue to survive in **Zone 404**, **Arzagar 4.04**, and **Fyrnulfir**.
+> Let the **steel hunt** begin!
 
 ---
 
-### ⚙️ Боевой арсенал и технологии
+# 💻 Tech Stack:
 
-#### **Тяжелая броня и десктоп (Core & UI)**
-![C++](https://shields.io)
-![C#](https://shields.io)
-![Qt](https://shields.io)
-![QML](https://shields.io)
-![Python](https://shields.io)
-
-#### **Веб-системы и интерфейсы (Web & Design)**
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Figma](https://shields.io)
-
-#### **Ангар и инструменты (Tools)**
-![Visual Studio](https://shields.io)
-![GitHub](https://shields.io)
+| Module | Arsenal |
+| :--- | :--- |
+| **🛡️ Core & Engine** | **`C++`** • **`C#`** • **`Python`** • **`Unreal Engine`** |
+| **🎯 UI & Desktop** | **`Qt`** • **`QML`** • **`Markdown`** |
+| **📡 Web Systems** | **`HTML5`** • **`CSS3`** • **`JavaScript`** |
+| **🔧 Hangar & Design** | **`Visual Studio`** • **`Figma`** • **`Blender`** • **`Git`** • **`nVIDIA`** |
 
 ---
 
-### 📡 Телеметрия и статистика радара
+# 📊 Radar Telemetry:
 
-<div align="center">
-  <img height="165" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="165" src="https://vercel.app" alt="Top Languages" />
-</div>
-
----
-
-<!-- Скрытый блок-пасхалка: Walküre -->
-<details>
-<summary>🛡️ <b>[ РАДАР: ЗАСЕЧЕНА ТЯЖЕЛАЯ ЦЕЛЬ — WALKÜRE ]</b></summary>
-<br>
-
-```text
-+-----------------------------------------------------------------------+
-
-|  [ БОРТОВОЙ ЖУРНАЛ // WALKÜRE ]   >>>   УРОВЕНЬ ПРОКАЧКИ: VII (MAX)   |
-|  КЛАСС: Тяжелый штурмовой танк   //   ПОЗЫВНОЙ: «Валькирия»           |
-|                                                                       |
-|  > Корпус [Тяжелая сварная броня]: C++ / C# — держит любой удар       |
-|  > Орудие [Крупный калибр]: Qt / QML — точный выстрел в интерфейс     |
-|  > Двигатель [Форсаж]: Python / JS — разгон для тарана багов          |
-|  > Боевое умение [Магнитный импульс]: притягивает рефакторинг         |
-|    и отключает костыли противника в радиусе 50 метров                  |
-|                                                                       |
-|  СТАТУС БОЯ: Зона сужается. Включен «Магнитный импульс» — идем        |
-|  на таран в ветку main!                                               |
-+-----------------------------------------------------------------------+
+```diff
++ [ ONLINE ] Hull Integrity: 100% (C++ / C# / Unreal Engine)
+! [ ACTIVE ] Fire Control System: Ready (Qt / QML / Python)
+! [ ACTIVE ] Navigation & Comms: Linked (JS / HTML5 / CSS3)
+- [ DANGER ] Zone is shrinking: keep pushing clean commits to main
 ```
 
+---
+
+<details>
+<summary>🛡️ <b>[ RADAR: HEAVY TARGET DETECTED — WALKÜRE VII ] (Click to inspect)</b></summary>
+<br>
+
+> [!CAUTION]
+> **UNIT: WALKÜRE (TIER VII) // STATUS: IN THE ZONE**
+> * **Hull [Heavy Welded Armor]:** `C++` / `C#` / `Unreal Engine` — built to survive any impact
+> * **Main Gun [High Caliber]:** `Qt` / `QML` / `Python` — precision shots straight to production
+> * **Engine [Turbocharger]:** `JavaScript` / `HTML5` / `CSS3` — full speed ramming into bugs
+> * **Combat Ability [Magnetic Pulse]:** pulls refactoring closer and disables enemy spaghetti code within a 50m radius
+
 </details>
+
+
